@@ -1,0 +1,9 @@
+{
+	"appId": "com.kudeta.ticketing",
+	"appName": "Ticketing App",
+	"webDir": "www",
+	"server": {
+		"url": "https://boondocks-jigsaw-superglue.ngrok-free.dev/ticketing",
+		"cleartext": true
+	}
+}
